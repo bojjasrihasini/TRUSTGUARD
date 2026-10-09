@@ -1,0 +1,6 @@
+{
+  "name": "TrustGraph 360 - AI Digital Risk Detection & Response Platform",
+  "description": "Enterprise AI-powered digital risk protection platform for detecting fake profiles, brand impersonation, phishing, and scam networks with explainable risk scoring, graph analysis, and attack path simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
